@@ -1,0 +1,663 @@
+:root{
+    --color-primary: #f05416;
+    --color-secondary: #2B2D42;
+    --color-tertiary: #F8F32B;
+    --color-four: #40435E;
+    --color-five:#74789F;
+    --fondo-segundaseccion: #1e2235;
+}
+
+@media (max-width: 768px) {
+
+  .header{
+    padding: 0;
+    grid-template-columns: 1fr;
+  }
+
+  .logo{
+    font-size: 1.1rem;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    margin-left: 0;
+  }
+
+  .botones{
+    margin-top: 1rem;
+    margin-left: 0;
+  }
+
+  .item{
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+  }
+
+  .grid-areas{
+    display: grid;
+    grid-template-areas:
+    "header"
+    "sidebar"
+    "content"
+    "skills"
+    "info"
+    "proyectos";
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar{
+    font-size: 1.5rem;
+    text-align: center;
+    border: none;
+  }
+
+  .siderbar-text{
+    display: flex;
+    flex-direction: column;
+  }
+
+  #text-small {
+    position: relative;
+    margin-top: 10px;
+  }
+
+  .sidebar-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .content-item-azul{
+    margin: 0;
+    width: 80%;
+    height: 80%;
+    margin-bottom: 10rem;
+  }
+
+  .content-item-amarillo{
+    width: 80%;
+    height: 80vh;
+    margin-bottom: 10rem;
+  }
+
+  /* Sobre mi */
+
+  .boton-sobremi{
+    width: 15vw;
+    margin-left: 40vw;
+  }
+
+  .contenedor-sobremi{
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .sobremi{
+    justify-content: flex-start;
+    width: 100%;
+  }
+
+  .texto-sobremi{
+    margin: 0;
+    width: 100%;
+  }
+
+  .subtitle-sobremi {
+    text-align: center;
+  }
+
+  .grid-cajitas{
+    width: 100%;
+  }
+
+
+  .skills{
+    height: auto;
+    padding-bottom: 2rem;
+  }
+
+  .info{
+    height: auto;
+    padding-top: 25rem;
+    overflow: hidden;
+    border: none;
+    padding: 0;
+  }
+
+  .contenedores-skills{
+    margin-top: 0;
+    grid-template-columns: 1fr;
+    height: auto;
+    gap: 2rem;
+  }
+
+  .item-skills{
+    min-height: 300px;
+  }
+
+  .info-section{
+    border: none;
+  }
+
+  .separador-skills{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+
+  /* Proyectos */
+  .contain-title-main{
+    margin: 0;
+  }
+
+  .title-main{
+    display: flex;
+    justify-content: center;
+    margin-top: 4rem;
+  }
+
+ .proyectos-info{
+    grid-template-areas:
+    "sidebar-proyectos"
+    "proyectos-pequeños";
+    grid-template-columns: 1fr;
+    height: auto;
+    margin: 0;
+}
+
+.title-main-contactame{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50%;
+}
+
+.title-main-contactame h2{
+    margin: 0;
+}
+
+.contenedor-main--formulario{
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+}
+
+.form-nombre{
+    width: 100%;
+    text-align: center;
+    margin-top: 2rem;
+}
+
+#nombre{
+    border-bottom: 2px solid var(--color-tertiary);
+    justify-content: center;
+}
+
+#nombre-input{
+    margin-top: 1rem;
+    border-radius: 10px;
+}
+
+.boton-enviar{
+    height: 7rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#boton-enviar-st{
+    background-color: var(--color-tertiary);
+    border-radius: 20px;
+    color: #1e2235;
+    border: 2px solid var(--color-four);
+    width: 30vw;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+}
+
+
+/* =========================================================
+   TABLET - MAX WIDTH 1024PX
+========================================================= */
+
+@media screen and (max-width: 1024px){
+
+    .grid-areas{
+        grid-template-areas:
+        "header"
+        "sidebar"
+        "content"
+        "skills"
+        "info"
+        "proyectos"
+        "contactame";
+        grid-template-columns: 1fr;
+    }
+
+    .header{
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        justify-items: center;
+        padding: 1.5rem;
+    }
+
+    .logo{
+        margin-left: 0;
+        font-size: clamp(1.5rem, 3vw, 2rem);
+    }
+
+    .botones{
+        margin-left: 0;
+        width: 100%;
+        gap: 1rem;
+    }
+
+    .item{
+        font-size: 1rem;
+    }
+
+    .sidebar{
+        min-height: auto;
+        text-align: center;
+        padding: 4rem 2rem;
+    }
+
+    .sidebar h2{
+        font-size: clamp(2rem, 5vw, 3.2rem);
+    }
+
+    .sidebar-button{
+        width: 70%;
+        height: auto;
+        padding: 1rem;
+        margin-top: 2rem;
+    }
+
+    .content{
+        justify-content: center;
+        padding: 4rem 0;
+    }
+
+    .content-item-amarillo{
+        width: 50vw;
+        height: 350px;
+    }
+
+    .content-item-azul{
+        width: 50vw;
+        height: 360px;
+        margin-left: 0;
+    }
+
+    .skills{
+        height: auto;
+        padding-bottom: 5rem;
+    }
+
+    .contenedor-sobremi{
+        grid-template-columns: 1fr;
+        height: auto;
+        gap: 3rem;
+    }
+
+    .texto-sobremi{
+        width: 85%;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .grid-cajitas{
+        width: 85%;
+        height: auto;
+    }
+
+    .item-azul-grid-span{
+        font-size: clamp(2rem, 5vw, 3rem);
+        padding: 0;
+    }
+
+    .item-azul-grid-info{
+        padding: 0;
+    }
+
+    .info{
+        height: auto;
+        padding-bottom: 4rem;
+    }
+
+    .contenedores-skills{
+        width: 90%;
+        grid-template-columns: 1fr;
+        height: auto;
+        gap: 2rem;
+        margin-top: 2rem;
+    }
+
+    .item-skills{
+        padding-bottom: 2rem;
+    }
+
+    .separador-skills{
+        margin-left: 0;
+        justify-content: center;
+    }
+
+    .proyectos{
+        height: auto;
+        padding-bottom: 5rem;
+    }
+
+    .contain-title-main{
+        margin: 4rem auto 0 auto;
+        margin: 0;
+    }
+
+    .title-main{
+        margin-left: 35%;
+    }
+
+    .info-title{
+        margin: 0;
+    }
+
+    .proyectos-info{
+        grid-template-areas:
+        "sidebar-proyectos"
+        "proyectos-pequeños";
+        grid-template-columns: 1fr;
+        height: auto;
+        gap: 4rem;
+        margin: 3rem 2rem;
+    }
+
+    .proyectos-pequeños{
+        grid-template-columns: 1fr;
+        margin-left: 0;
+    }
+
+    .title-main-inferior{
+        margin-left: 2rem;
+        width: 85%;
+        height: auto;
+    }
+
+    .informacion-main-inferior{
+        width: 85%;
+        margin-left: 2rem;
+        height: auto;
+    }
+
+    .container-tags{
+        width: 85%;
+        margin-left: 2rem;
+    }
+
+    .texto-visualizer{
+        width: 35%;
+    }
+
+    .boton-enlace{
+        width: 80%;
+    }
+
+    .contactame{
+        height: auto;
+        min-height: 60vh;
+        padding: 0;
+    }
+
+      .footer-container{
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        text-align: center;
+    }
+
+    .footer-links,
+    .footer-contact{
+        align-items: center;
+    }
+
+
+}
+
+
+/* =========================================================
+   MOBILE PEQUEÑO - MAX WIDTH 480PX
+========================================================= */
+
+@media screen and (max-width: 480px){
+
+    .header{
+        padding: 1rem;
+    }
+
+    .botones{
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .item{
+        width: 100%;
+        min-height: 45px;
+    }
+
+    .sidebar{
+        padding: 3rem 1rem;
+    }
+
+    .sidebar h2{
+        font-size: clamp(1.8rem, 8vw, 2.5rem);
+        line-height: 1.3;
+    }
+
+    #text-small{
+        font-size: 0.95rem;
+    }
+
+    .sidebar-button{
+        width: 90%;
+    }
+
+    .content{
+        padding: 3rem 0;
+    }
+
+    .content-item-amarillo{
+        width: 75vw;
+        height: 280px;
+    }
+
+    .content-item-azul{
+        width: 75vw;
+        height: 290px;
+    }
+
+    .texto-sobremi{
+        width: 95%;
+    }
+
+    .boton-sobremi{
+        width: 70%;
+    }
+
+    .subtitle-sobremi{
+        font-size: clamp(1.8rem, 8vw, 2.3rem);
+    }
+
+    .informacion-sobremi{
+        font-size: 0.95rem;
+    }
+
+    .grid-cajitas{
+        width: 95%;
+        grid-template-columns: 1fr;
+    }
+
+    .item-azul-grid{
+        padding: 1rem;
+    }
+
+    .item-azul-grid-span{
+        font-size: 2rem;
+    }
+
+    .separador-skills p{
+        width: 12rem;
+        font-size: 0.9rem;
+    }
+
+    .contenedores-skills{
+        width: 95%;
+    }
+
+    .item-skills-grid{
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .items-skills-grid-inside{
+        grid-template-columns: 1fr;
+        gap: 2px;
+    }
+
+    .caja-inside-son{
+        width: 90%;
+    }
+
+    .contain-title-main{
+        width: 12rem;
+        margin: 0;
+    }
+
+    .title-main{
+        margin: 0;
+    }
+    
+
+    .proyectos-info{
+        margin: 2rem 1rem;
+    }
+
+    .texto-visualizer{
+        width: 50%;
+        height: 20%;
+        margin-left: 1rem;
+        margin-top: 1rem;
+    }
+
+    .title-main-inferior{
+        margin-left: 1rem;
+        font-size: 1rem;
+    }
+
+    .informacion-main-inferior{
+        width: 90%;
+        margin-left: 1rem;
+    }
+
+    .informacion-main-inferior p{
+        font-size: 0.95rem;
+    }
+
+    .container-tags{
+        width: 90%;
+        margin-left: 1rem;
+        grid-template-columns: 1fr;
+    }
+
+    .boton-enlace{
+        width: 90%;
+    }
+
+    .boton-enlace p{
+        font-size: 0.95rem;
+    }
+
+    .info{
+        padding: 0;
+    }
+
+    .boton-sobremi{
+        margin: 0;
+        margin-left: 2.6rem;
+    }
+
+    .title-main-contactame{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .title-main-contactame h2{
+        margin: 0;
+    }
+
+    .contenedor-main--formulario{
+        height: 80vh;
+        display: flex;
+        justify-content: center;
+    }
+
+    .form-nombre{
+        width: 100%;
+        text-align: center;
+        margin-top: 2rem;
+    }
+
+    #nombre{
+        border-bottom: 2px solid var(--color-tertiary);
+        justify-content: center;
+    }
+
+    #nombre-input{
+        margin-top: 1rem;
+        border-radius: 10px;
+    }
+
+    .boton-enviar{
+        height: 7rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #boton-enviar-st{
+        background-color: var(--color-tertiary);
+        border-radius: 20px;
+        color: #1e2235;
+        border: 2px solid var(--color-four);
+        width: 30vw;
+        font-weight: bold;
+        font-size: 1.1rem;
+    }
+
+        .footer{
+        padding-top: 3rem;
+    }
+
+    .footer-container{
+        width: 92%;
+    }
+
+    .footer-logo h2{
+        font-size: 1.6rem;
+    }
+
+    .footer-logo p,
+    .footer-links a,
+    .footer-contact p,
+    .footer-copy p{
+        font-size: 0.9rem;
+    }
+
+
+}
